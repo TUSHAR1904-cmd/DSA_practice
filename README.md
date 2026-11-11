@@ -1,2 +1,3 @@
 # DSA_practice
-for personal use only
+I have created this repo to practice DSA questions and become god in it ... that was not a typo and i mean it 
+
